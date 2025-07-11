@@ -1,6 +1,6 @@
 # ✅ Commit Convention
 
-## ▶️ 기책
+## ▶️ 기본 원칙
 
 - **AngularJS Commit Convention**을 사용합니다.
 
