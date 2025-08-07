@@ -16,3 +16,4 @@
 - [[Frontend Code Convention]]
 - [[Frontend Technical Stack]]
 - [[Google Analytics]]
+- [[Sentry]]
