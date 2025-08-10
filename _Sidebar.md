@@ -11,6 +11,7 @@
 ## Backend
 - [[Backend Code Convention]]
 - [[Backend Technical Stack]]
+- [[Backend Logging Strategy]]
 
 ## Frontend
 - [[Frontend Code Convention]]
