@@ -18,3 +18,5 @@
 - [[Google Analytics]]
 - [[Sentry]]
 - [[development/production 빌드 및 배포 환경 분리]]
+- [[시맨틱 버저닝 적용]]
+- [[최신 배포 버전이 노출되도록 설정]]
